@@ -31,7 +31,6 @@ set smartcase
 
 " 启用行尾空白的显示
 set list
-set listchars=tab:»\ ,trail:·
 
 " 高亮当前行
 set cursorline

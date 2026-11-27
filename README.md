@@ -26,15 +26,28 @@
 #### 相关文件
 
 - [.zshrc](.zshrc)
+- [.zshenv](.zshenv)
+- [install-zsh.sh](install-zsh.sh)
+- [link.sh](link.sh)
 
 #### 说明
 
 - 文件放在根目录`~`下。
+- `install-zsh.sh` 一键完成`uv`、zsh、oh-my-zsh、插件、powerlevel10k、dotfiles链接和交互式默认zsh配置，支持无`sudo`的个人账号环境。
+- `link.sh` 可单独重新同步`.zshenv`、`.zshrc`软链接和`.p10k.zsh`，覆盖前会备份已有文件。
 - 添加了`numf`和`numd`命令，分别可以统计当前文件夹下的`文件数`和`文件夹数`。
 - 支持`ll`命令。
 - 添加快捷键`ctrl+f`补全命令，`ctrl+j`执行命令(配合oh-my-zsh使用)。
 - 添加`ex`命令，可以自动识别文件格式进行解压。
 - shell改为`vi`模式，比较适合我的习惯。
+
+首次安装：
+
+```bash
+cd ~/shared_data/config/dot-files
+./install-zsh.sh
+exec zsh
+```
 
 ---
 
